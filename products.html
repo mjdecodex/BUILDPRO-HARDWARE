@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Products | BUILDPRO HARDWARE</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>BUILDPRO HARDWARE</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <section class="products-section">
+
+        <h1>Our Hardware Products</h1>
+
+        <p class="intro">
+            Find quality building materials and hardware products.
+        </p>
+
+        <div class="product-container">
+
+            <div class="product-card">
+                <img src="images/cement.png" alt="Bag of cement">
+                <h3>Simba Cement</h3>
+                <p>Quality cement for construction.</p>
+                <h4>TZS 18,000</h4>
+                <button onclick="addToCart('Simba Cement', 18000)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/brick.png" alt="Building bricks">
+                <h3>Building Bricks</h3>
+                <p>Strong bricks for house construction.</p>
+                <h4>TZS 1,000</h4>
+                <button onclick="addToCart('Building Bricks', 1000)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/sink.png" alt="Bathroom sink">
+                <h3>Bathroom Sink</h3>
+                <p>Modern sink for bathroom finishing.</p>
+                <h4>TZS 85,000</h4>
+                <button onclick="addToCart('Bathroom Sink', 85000)">
+                    Add to Cart
+                </button>
+            </div>
+
+            <div class="product-card">
+                <img src="images/tiles.png" alt="Floor tiles">
+                <h3>Floor Tiles</h3>
+                <p>Beautiful tiles for floors and walls.</p>
+                <h4>TZS 25,000</h4>
+                <button onclick="addToCart('Floor Tiles', 25000)">
+                    Add to Cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 BUILDPRO HARDWARE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

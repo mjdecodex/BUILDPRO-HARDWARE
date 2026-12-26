@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shopping Cart | BUILDPRO HARDWARE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>BUILDPRO HARDWARE</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main class="cart-section">
+        <h1>My Shopping Cart</h1>
+        <p>Review your selected products before ordering.</p>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-summary">
+            <h2 id="cart-total">Total: TZS 0</h2>
+
+            <button onclick="sendWhatsAppOrder()">
+                Order Through WhatsApp
+            </button>
+
+            <a href="products.html" class="continue-link">
+                Continue Shopping
+            </a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BUILDPRO HARDWARE. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
