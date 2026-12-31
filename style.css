@@ -260,3 +260,522 @@ footer {
         margin: 15px 0 0;
     }
 }
+<section class="about-extra">
+    <h2>Our Mission</h2>
+    <p>
+        Our mission is to provide quality building materials
+        and hardware products at affordable prices while
+        ensuring customer satisfaction.
+    </p>
+
+    <h2>Our Vision</h2>
+    <p>
+        To become a trusted hardware supplier known for
+        quality products, reliable services and excellent
+        customer relationships.
+    </p>
+
+    <h2>Why Choose BUILDPRO HARDWARE?</h2>
+    <div class="why-us">
+        <div>✓ Quality Building Materials</div>
+        <div>✓ Affordable Prices</div>
+        <div>✓ Friendly Customer Service</div>
+        <div>✓ Wide Range of Products</div>
+        <div>✓ Easy Ordering Through WhatsApp</div>
+    </div>
+</section>
+
+.customer-welcome {
+    background: linear-gradient(135deg, #12452d, #218653);
+    color: white;
+    padding: 45px 30px;
+    margin: 40px auto;
+    max-width: 1000px;
+    text-align: center;
+    border-radius: 18px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.customer-welcome h2 {
+    color: #f5c542;
+    font-size: 30px;
+}
+
+.customer-welcome h3 {
+    color: #f5c542;
+    margin-top: 25px;
+}
+
+.customer-welcome p {
+    color: white;
+    line-height: 1.9;
+}
+
+.customer-form {
+    max-width: 750px;
+    margin: 40px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 18px;
+    border: 2px solid #e6b83f;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+}
+
+.customer-form h2 {
+    color: #17613b;
+    text-align: center;
+}
+
+.customer-form p {
+    text-align: center;
+    color: #555;
+    line-height: 1.7;
+}
+
+.customer-form label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 7px;
+    color: #17613b;
+    font-weight: bold;
+}
+
+.customer-form input,
+.customer-form select,
+.customer-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cbd8ce;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 15px;
+    background: #f8fcf9;
+}
+
+.customer-form input:focus,
+.customer-form select:focus,
+.customer-form textarea:focus {
+    outline: none;
+    border: 2px solid #26945a;
+}
+
+.customer-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background: #17613b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.customer-form button:hover {
+    background: #e6b83f;
+    color: #123d2b;
+}
+
+/* SPECIAL SERVICES DESIGN */
+
+.special-services {
+    max-width: 1100px;
+    margin: 50px auto;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+.special-services > h2 {
+    color: #17613b;
+    font-size: 30px;
+    text-align: center;
+}
+
+.services-intro {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+}
+
+.service-box {
+    background: linear-gradient(145deg, #ffffff, #eaf7ef);
+    padding: 28px 18px;
+    border-radius: 15px;
+    border-bottom: 5px solid #e6b83f;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: 0.4s ease;
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    background: #17613b;
+    border-bottom-color: #e6b83f;
+}
+
+.service-box span {
+    font-size: 42px;
+}
+
+.service-box h3 {
+    color: #17613b;
+}
+
+.service-box p {
+    color: #555;
+    line-height: 1.7;
+}
+
+.service-box:hover h3,
+.service-box:hover p {
+    color: white;
+}
+
+.special-message {
+    margin-top: 40px;
+    padding: 40px 20px;
+    border-radius: 18px;
+    background: linear-gradient(120deg, #103b27, #218653);
+    color: white;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.special-message h2 {
+    color: #f5c542;
+}
+
+.special-message p {
+    color: white;
+    font-size: 17px;
+}
+
+.explore-btn {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 14px 25px;
+    background: #e6b83f;
+    color: #123d2b;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.explore-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* SMOOTH ANIMATION */
+
+.service-box,
+.special-message,
+.customer-form {
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    .special-services > h2 {
+        font-size: 23px;
+    }
+
+    .special-message h2 {
+        font-size: 22px;
+    }
+
+    .customer-form {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+}
+
+
+/* MAIN PAGE BACKGROUND */
+
+body {
+    background: linear-gradient(
+        135deg,
+        #f4f8f4,
+        #e5f2e9,
+        #fff9e8
+    );
+}
+
+/* WELCOME SECTION */
+
+.customer-welcome {
+    background: linear-gradient(
+        120deg,
+        #0d3825,
+        #17613b,
+        #26945a
+    );
+    border: 2px solid #e6b83f;
+}
+
+/* SERVICES BACKGROUND */
+
+.special-services {
+    background: linear-gradient(
+        135deg,
+        #edf7ef,
+        #fffdf5
+    );
+    border-radius: 20px;
+}
+
+/* FORM BACKGROUND */
+
+.customer-form {
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #f0f8f2
+    );
+}
+
+/* INPUT HOVER EFFECT */
+
+.customer-form input:hover,
+.customer-form select:hover,
+.customer-form textarea:hover {
+    border-color: #e6b83f;
+}
+
+/* BUTTON EFFECT */
+
+.customer-form button {
+    background: linear-gradient(
+        120deg,
+        #12452d,
+        #26945a
+    );
+    transition: 0.3s ease;
+}
+
+.customer-form button:hover {
+    background: linear-gradient(
+        120deg,
+        #e6b83f,
+        #f5d477
+    );
+    color: #123d2b;
+    transform: translateY(-3px);
+}
+
+/* SECTION SHADOW */
+
+.about-extra,
+.customer-form,
+.special-services {
+    box-shadow: 0 8px 25px rgba(18, 69, 45, 0.10);
+}
+
+/* SMOOTH PAGE */
+
+html {
+    scroll-behavior: smooth;
+}<section class="product-intro">
+<h2>Everything You Need to Build Your Future!</h2>
+
+<p>
+    Whether you are constructing your dream home,
+    renovating your property or managing a major
+    construction project, BUILDPRO HARDWARE is here
+    to make your journey easier.
+</p>
+
+<p>
+    Explore our wide selection of construction materials,
+    plumbing supplies, bathroom accessories and home
+    finishing products. Quality is our commitment!
+</p>
+
+<h3>One Store. Many Solutions. Better Building!</h3>
+</section>
+.home-hero {
+    min-height: 600px;
+    width: auto;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    border-radius: 0;
+}
+x;
+}
+
+.home-btn {
+    background: #e6b83f;
+    color: #123d2b;
+    padding: 14px 22px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.home-btn.secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.home-btn.secondary:hover {
+    background: white;
+    color: #17613b;
+}
+
+@keyframes homeAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 600px) {
+    .home-hero {
+        min-height: 450px;
+        padding: 25px;
+        margin: 10px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-content p {
+        font-size: 15px;
+    }
+}
+
+.home-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 55px 40px;
+    min-height: 500px;
+
+    background: linear-gradient(
+        120deg,
+        #073b29,
+        #17613b,
+        #25865a
+    );
+
+    overflow: hidden;
+}
+
+.home-content {
+    flex: 1;
+    color: white;
+}
+
+.home-tag {
+    display: inline-block;
+    background: #e6b83f;
+    color: #123d2b;
+    padding: 10px 16px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.home-content h1 {
+    color: white;
+    font-size: 42px;
+    line-height: 1.3;
+    margin: 25px 0;
+}
+
+.home-content h1 span {
+    color: #f5c542;
+}
+
+.home-content p {
+    color: #ffffff;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.home-btn {
+    display: inline-block;
+    background: #e6b83f;
+    color: #123d2b;
+    padding: 14px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.home-btn:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
+.home-features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+    color: white;
+    font-size: 13px;
+}
+
+.home-image {
+    flex: 1;
+}
+
+.home-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid #e6b83f;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+@media(max-width: 700px) {
+    .home-hero {
+        flex-direction: column;
+        padding: 35px 20px;
+    }
+
+    .home-content h1 {
+        font-size: 30px;
+    }
+
+    .home-image img {
+        height: 260px;
+    }
+}

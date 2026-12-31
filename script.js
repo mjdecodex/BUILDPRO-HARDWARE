@@ -139,3 +139,36 @@ function sendWhatsAppOrder() {
     window.open(whatsappURL, "_blank");
 }
 document.addEventListener("DoMContentLoaded",displaycart);
+
+
+<script>
+document.getElementById("customerForm").addEventListener("submit", function(e) {
+
+    e.preventDefault();
+
+    const name = document.getElementById("fullName").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+    const country = document.getElementById("country").value;
+    const gender = document.getElementById("gender").value;
+    const message = document.getElementById("message").value;
+
+    // Replace with your business WhatsApp number
+    const businessNumber = "255XXXXXXXXX";
+
+    const whatsappMessage =
+        "NEW CUSTOMER MESSAGE - BUILDPRO HARDWARE\n\n" +
+        "Name: " + name + "\n" +
+        "Email: " + email + "\n" +
+        "Phone: " + phone + "\n" +
+        "Country: " + country + "\n" +
+        "Gender: " + gender + "\n\n" +
+        "Question: " + message;
+
+    const url = "https://wa.me/" + businessNumber +
+                "?text=" + encodeURIComponent(whatsappMessage);
+
+    window.open(url, "_blank");
+
+});
+</script>

@@ -3,6 +3,111 @@
 <head> 
     <link rel="stylesheet" href="style.css">
     <title>about us</title>
+    <style>
+        /* ABOUT US PAGE DECORATION */
+        
+        body {
+            background: #f4f8f4;
+        }
+        
+        /* Beautiful headings */
+        h1 {
+    color: #17613b;
+    text-shadow: none;
+    letter-spacing: 1px;
+}
+        
+        h2 {
+            color: #17613b;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: #e6b83f;
+            margin-top: 8px;
+            border-radius: 10px;
+        }
+        
+        /* Paragraph styling */
+        p {
+            line-height: 1.8;
+            color: #444;
+        }
+        
+        /* Navigation effects */
+        nav a {
+            transition: 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+        
+        nav a:hover {
+            background: #e6b83f;
+            color: #123d2b;
+            transform: translateY(-3px);
+        }
+        
+        /* Sections decoration */
+        section {
+            border-radius: 12px;
+            transition: 0.3s ease;
+        }
+        
+        /* Buttons */
+        button, .btn {
+            background: linear-gradient(135deg, #17613b, #26945a);
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        
+        button:hover, .btn:hover {
+            background: #e6b83f;
+            color: #123d2b;
+            transform: scale(1.05);
+        }
+        
+        /* Footer decoration */
+        footer {
+            background: linear-gradient(120deg, #123d2b, #23734b);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        footer p {
+            color: white;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Mobile appearance */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+        
+            section {
+                margin-bottom: 15px;
+            }
+        
+            nav a {
+                display: inline-block;
+                margin: 4px;
+            }
+        }
+        </style>
    
 </head>
 
@@ -25,6 +130,129 @@
             prices.</p>
         </main>
 
+        <section class="about-extra">
+            <h2>Our Mission</h2>
+            <p>
+                Our mission is to provide quality building materials
+                and hardware products at affordable prices while
+                ensuring customer satisfaction.
+            </p>
+        
+            <h2>Our Vision</h2>
+            <p>
+                To become a trusted hardware supplier known for
+                quality products, reliable services and excellent
+                customer relationships.
+            </p>
+        
+            <h2>Why Choose BUILDPRO HARDWARE?</h2>
+            <div class="why-us">
+                <div>✓ Quality Building Materials</div>
+                <div>✓ Affordable Prices</div>
+                <div>✓ Friendly Customer Service</div>
+                <div>✓ Wide Range of Products</div>
+                <div>✓ Easy Ordering Through WhatsApp</div>
+            </div>
+        </section>
 
-</body>
-</html>
+
+
+      <section class="special-services">
+
+    <h2>Everything You Need, All in One Place!</h2>
+    <p class="services-intro">
+        From foundation to finishing, BUILDPRO HARDWARE
+        provides materials to support every stage of your project.
+    </p>
+
+    <div class="services-container">
+
+        <div class="service-box">
+            <span>🏠</span>
+            <h3>Building Materials</h3>
+            <p>Cement, bricks, sand, stones and steel bars for strong foundations.</p>
+        </div>
+
+        <div class="service-box">
+            <span>🚿</span>
+            <h3>Bathroom Essentials</h3>
+            <p>Modern sinks, toilets, showers, taps and bathroom accessories.</p>
+        </div>
+
+        <div class="service-box">
+            <span>🏡</span>
+            <h3>Home Finishing</h3>
+            <p>Beautiful tiles, paints and finishing materials for your dream home.</p>
+        </div>
+
+        <div class="service-box">
+            <span>⚡</span>
+            <h3>Electrical Supplies</h3>
+            <p>Electrical materials and accessories for your building projects.</p>
+        </div>
+
+    </div>
+
+    <div class="special-message">
+        <h2>YOU DESERVES THE BEST!</h2>
+        <p>Quality Materials. Reliable Service. Better Building.</p>
+        <a href="products.html" class="explore-btn">
+            Explore Our Products →
+        </a>
+    </div>
+
+</section>
+        <section class="customer-form">
+            <h2>We Would Love to Hear From You!</h2>
+        
+            <p>
+                Have a question about our products or services?
+                Fill in the form below and let us know how we can help.
+            </p>
+        
+            <form id="customerForm">
+
+                <label>Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            
+                <label>Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email">
+            
+                <label>Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number" required>
+            
+                <label>Select Your Country</label>
+                <select id="country" required>
+                    <option value="">Choose your country</option>
+                    <option>Tanzania</option>
+                    <option>Kenya</option>
+                    <option>Uganda</option>
+                    <option>Rwanda</option>
+                    <option>Burundi</option>
+                    <option>South Africa</option>
+                    <option>Nigeria</option>
+                    <option>Ghana</option>
+                    <option>Other</option>
+                </select>
+            
+                <label>Gender</label>
+                <select id="gender" required>
+                    <option value="">Select gender</option>
+                    <option>Male</option>
+                    <option>Female</option>
+                    <option>Prefer not to say</option>
+                </select>
+            
+                <label>Your Question or Message</label>
+                <textarea id="message" rows="5"
+                    placeholder="How can we help you?"
+                    required></textarea>
+            
+                <button type="submit">Send Message via WhatsApp</button>
+            
+            </form>
+                
+                </select>
+        
+            </body>
+            </html>

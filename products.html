@@ -20,13 +20,59 @@
             <a href="about.html">About Us</a>
             <a href="contact.html">Contact</a>
             <a href="cart.html">Cart</a>
-        </nav>
+        </nav><section class="products-hero">
+            <div class="hero-content">
+                <span class="hero-tag">WELCOME TO BUILDPRO HARDWARE</span>
+        
+                <h1>BUILD STRONG. BUILD SMART. BUILD WITH US!</h1>
+        
+                <p>
+                    Discover quality building materials and modern
+                    hardware products at affordable prices.
+                    From foundation to finishing, we have what
+                    your project needs!
+                </p>
+        
+                <a href="#product-list" class="shop-now-btn">
+                    Explore Our Products →
+                </a>
+            </div>
+        </section>
+        
+        <section class="shopping-benefits">
+            <div>🏗️ Quality Materials</div>
+            <div>💰 Affordable Prices</div>
+            <div>🤝 Customer Satisfaction</div>
+            <div>📱 Easy WhatsApp Ordering</div>
+        </section>
+
+
+
     </header>
 
     <section class="products-section">
 
         <h1>Our Hardware Products</h1>
 
+
+<section class="product-intro">
+    <h2>Everything You Need to Build Your Future!</h2>
+
+    <p>
+        Whether you are constructing your dream home,
+        renovating your property or managing a major
+        construction project, BUILDPRO HARDWARE is here
+        to make your journey easier.
+    </p>
+
+    <p>
+        Explore our wide selection of construction materials,
+        plumbing supplies, bathroom accessories and home
+        finishing products. Quality is our commitment!
+    </p>
+
+    <h3>One Store. Many Solutions. Better Building!</h3>
+</section>
         <p class="intro">
             Find quality building materials and hardware products.
         </p>
@@ -81,6 +127,113 @@
     </footer>
 
     <script src="script.js"></script>
+    <style>
+        /* ABOUT US PAGE DECORATION */
+        
+        body {
+            background: #f4f8f4;
+        }
+        
+        /* Beautiful headings */
+        h1 {
+            color: #e6b83f;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+            letter-spacing: 1px;
+        }
+        
+        h2 {
+            color: #17613b;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        h2::after {
+            content: "";
+            display: block;
+            width: 65px;
+            height: 4px;
+            background: #e6b83f;
+            margin-top: 8px;
+            border-radius: 10px;
+        }
+        
+        /* Paragraph styling */
+        p {
+            line-height: 1.8;
+            color: #444;
+        }
+        
+        /* Navigation effects */
+        nav a {
+            transition: 0.3s ease;
+            padding: 10px 15px;
+            border-radius: 6px;
+        }
+        
+        nav a:hover {
+            background: #e6b83f;
+            color: #123d2b;
+            transform: translateY(-3px);
+        }
+        
+        /* Sections decoration */
+        section {
+            border-radius: 12px;
+            transition: 0.3s ease;
+        }
+        
+        /* Buttons */
+        button, .btn {
+            background: linear-gradient(135deg, #17613b, #26945a);
+            color: white;
+            padding: 12px 22px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+        
+        button:hover, .btn:hover {
+            background: #e6b83f;
+            color: #123d2b;
+            transform: scale(1.05);
+        }
+        
+        /* Footer decoration */
+        footer {
+            background: linear-gradient(120deg, #123d2b, #23734b);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+        
+        footer p {
+            color: white;
+        }
+        
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        /* Mobile appearance */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 28px;
+            }
+        
+            section {
+                margin-bottom: 15px;
+            }
+        
+            nav a {
+                display: inline-block;
+                margin: 4px;
+            }
+        }
+        </style>
+
+
 
 </body>
 </html>
